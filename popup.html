@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        body { font-family: monospace; padding: 12px; width: 420px; }
+        h3 { margin: 0 0 10px; }
+        label { font-size: 11px; color: #888; }
+        .value {
+            background: #f4f4f4;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            padding: 6px 8px;
+            font-size: 12px;
+            word-break: break-all;
+            margin: 4px 0 12px;
+        }
+        button {
+            width: 100%;
+            padding: 8px;
+            background: #1a73e8;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 13px;
+        }
+        button:hover { background: #1558b0; }
+        #status { margin-top: 8px; font-size: 12px; color: green; text-align: center; }
+        #empty { color: #888; font-size: 13px; }
+    </style>
+</head>
+<body>
+    <h3> Video Download Link Extractor</h3>
+    <div id="empty">No token captured yet.<br>Play the video first.</div>
+    <div id="content" style="display:none">
+        <label>TOKEN</label>
+        <div class="value" id="token"></div>
+        <label>URL</label>
+        <div class="value" id="url"></div>
+        <button id="copyBtn"> Copy Token</button>
+        <div id="status"></div>
+    </div>
+    <script src="popup.js"></script>
+</body>
+</html>

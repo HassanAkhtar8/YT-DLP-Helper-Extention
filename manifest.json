@@ -1,0 +1,27 @@
+{
+    "manifest_version": 3,
+    "name": "Video Download Link Extractor",
+    "version": "1.0",
+    "description": "Extention for getting link that can be given to yt-dlp to download movies or series",
+    "icons": {
+        "16": "icon.png",
+        "48": "icon48.png"
+    },
+    "permissions": [
+        "webRequest",
+        "tabs",
+        "activeTab",
+        "storage",
+        "clipboardWrite"
+    ],
+    "host_permissions": [
+        "<all_urls>"
+    ],
+    "background": {
+        "service_worker": "background.js"
+    },
+    "action": {
+        "default_title": "Video Token Extractor",
+        "default_popup": "popup.html"
+    }
+}
